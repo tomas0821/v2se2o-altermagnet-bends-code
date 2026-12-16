@@ -1,0 +1,212 @@
+{
+ "A diffusive [110] shares": {
+  "E_F-0.1": {
+   "r": 6.044,
+   "sheet share of sigma_xx": 0.663,
+   "sheet share along [110], bulk (W >> l_s)": 0.635,
+   "sheet share along [110], no transverse spin-resolved current (l << W << l_s)": 0.563,
+   "same, also no transverse current per orbital (no interorbital scattering)": 0.494,
+   "strip/bulk longitudinal conductivity": 0.487
+  },
+  "E_F+0.0": {
+   "r": 7.986,
+   "sheet share of sigma_xx": 0.75,
+   "sheet share along [110], bulk (W >> l_s)": 0.714,
+   "sheet share along [110], no transverse spin-resolved current (l << W << l_s)": 0.591,
+   "same, also no transverse current per orbital (no interorbital scattering)": 0.477,
+   "strip/bulk longitudinal conductivity": 0.396
+  },
+  "E_F+0.1": {
+   "r": 11.358,
+   "sheet share of sigma_xx": 0.846,
+   "sheet share along [110], bulk (W >> l_s)": 0.816,
+   "sheet share along [110], no transverse spin-resolved current (l << W << l_s)": 0.661,
+   "same, also no transverse current per orbital (no interorbital scattering)": 0.529,
+   "strip/bulk longitudinal conductivity": 0.297
+  }
+ },
+ "B wide limit": {
+  "E=-0.19": {
+   "Nx": {
+    "xz": 1.0,
+    "xy": 0.4541
+   },
+   "Ny": {
+    "xz": 0.3203,
+    "xy": 0.2424
+   },
+   "P_pooled": 0.3333,
+   "P_orbital": 0.3209,
+   "b_up_ratio": 0.9726,
+   "b_dn_ratio": 1.0
+  },
+  "E=-0.14": {
+   "Nx": {
+    "xz": 1.0,
+    "xy": 0.4097
+   },
+   "Ny": {
+    "xz": 0.2787,
+    "xy": 0.2213
+   },
+   "P_pooled": 0.3333,
+   "P_orbital": 0.3184,
+   "b_up_ratio": 0.9671,
+   "b_dn_ratio": 1.0
+  },
+  "E=-0.09": {
+   "Nx": {
+    "xz": 1.0,
+    "xy": 0.3637
+   },
+   "Ny": {
+    "xz": 0.2481,
+    "xy": 0.1985
+   },
+   "P_pooled": 0.3333,
+   "P_orbital": 0.3163,
+   "b_up_ratio": 0.9627,
+   "b_dn_ratio": 1.0
+  },
+  "E=-0.04": {
+   "Nx": {
+    "xz": 1.0,
+    "xy": 0.3148
+   },
+   "Ny": {
+    "xz": 0.2237,
+    "xy": 0.1735
+   },
+   "P_pooled": 0.3333,
+   "P_orbital": 0.3149,
+   "b_up_ratio": 0.9596,
+   "b_dn_ratio": 1.0
+  },
+  "E=0.01": {
+   "Nx": {
+    "xz": 1.0,
+    "xy": 0.2607
+   },
+   "Ny": {
+    "xz": 0.2032,
+    "xy": 0.1449
+   },
+   "P_pooled": 0.3333,
+   "P_orbital": 0.3142,
+   "b_up_ratio": 0.9582,
+   "b_dn_ratio": 1.0
+  }
+ },
+ "B finite W: [W, E, P Kwant, P pooled bound, P orbital bound] at E_F": [
+  [
+   10,
+   -0.09,
+   0.322,
+   0.333,
+   0.333
+  ],
+  [
+   15,
+   -0.09,
+   0.305,
+   0.333,
+   0.3
+  ],
+  [
+   20,
+   -0.09,
+   0.278,
+   0.333,
+   0.308
+  ],
+  [
+   25,
+   -0.09,
+   0.269,
+   0.333,
+   0.312
+  ],
+  [
+   30,
+   -0.09,
+   0.269,
+   0.333,
+   0.317
+  ],
+  [
+   40,
+   -0.09,
+   0.282,
+   0.333,
+   0.308
+  ]
+ ],
+ "B kappa, W >= 20 sites, E_F +- 0.1 eV": {
+  "up/pooled": {
+   "kappa_lsq": 0.7896,
+   "mean": 0.7922,
+   "spread": [
+    0.769,
+    0.823
+   ]
+  },
+  "up/orbital": {
+   "kappa_lsq": 0.8076,
+   "mean": 0.8091,
+   "spread": [
+    0.769,
+    0.858
+   ]
+  },
+  "up/xz": {
+   "kappa_lsq": 0.973,
+   "mean": 0.9719,
+   "spread": [
+    0.895,
+    0.997
+   ]
+  },
+  "up/xy": {
+   "kappa_lsq": 0.564,
+   "mean": 0.5659,
+   "spread": [
+    0.477,
+    0.649
+   ]
+  },
+  "dn/pooled": {
+   "kappa_lsq": 0.8963,
+   "mean": 0.8962,
+   "spread": [
+    0.854,
+    0.942
+   ]
+  },
+  "dn/orbital": {
+   "kappa_lsq": 0.8963,
+   "mean": 0.8962,
+   "spread": [
+    0.854,
+    0.942
+   ]
+  },
+  "dn/xz": {
+   "kappa_lsq": 0.9581,
+   "mean": 0.9535,
+   "spread": [
+    0.86,
+    0.989
+   ]
+  },
+  "dn/xy": {
+   "kappa_lsq": 0.8088,
+   "mean": 0.8166,
+   "spread": [
+    0.695,
+    0.913
+   ]
+  }
+ },
+ "B P_T wide limit at E_F with fitted kappas, pooled": 0.2759,
+ "B P_T wide limit at E_F with fitted kappas, orbital": 0.2687
+}

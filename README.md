@@ -45,9 +45,10 @@ The stages build on each other. Every output is already in `data/`, so any later
 | S3 diffusive rules | `s3_diffusive.py`, `s3_analysis.py`, `s3b_lambda.py`, `s3c_elliott.py`, `s3d_kubo.py`, `s3e_hotspots.py`, `s3f_lambda_correction.py` | `s3_boltzmann.csv`, `s3_network.csv`, `s3_summary.json`, `s3_spin_accumulation.npy`, `s3b_lambda.csv`, `s3d_kubo.json`, `s3e_hotspots.json`, `s3f_lambda_correction.json` | Secs. 2.3 and 3.3, Fig. 4, SI S4 |
 | S4 readout | `s4_readout.py`, `s4_analysis.py`, `s4b_ishe.py` | `s4_diffusive.csv`, `s4_ballistic.csv`, `s4_summary.json`, `s4_mu_s_with_probes.npy`, `s4b_ishe.json` | Sec. 3.4, Fig. 5(a,b), SI S5 |
 | S5 disorder | `s5_disorder.py` (checkpointed; the longest run), `s5_analysis.py` | `s5_results.jsonl`, `s5_summary.json` | Sec. 3.5, Fig. 5(c), Table S2, SI S6 |
+| S6 arm lengths, probes, controls | `s6a_output_arm.py`, `s6b_readout_controls.py` (finite elements, full conductivity tensor), `s6c_asymmetric_L.py` (checkpointed), `s6c_analysis.py`, `s6d_orbital_bounds.py`, `s6e_narrow_limit.py` | `s6a_output_arm.csv`, `s6a_output_arm.json`, `s6b_readout_controls.csv`, `s6b_readout_controls.json`, `s6c_asymmetric_L.jsonl`, `s6c_summary.json`, `s6d_orbital_bounds.json`, `s6e_narrow_limit.json` | Secs. 3.1–3.5, SI S3–S6, Figs. S4(c) and S5(b), Table S3 |
 | Figures | `paper_figures.py` (Figs. 1–5), `si_figures.py` (Figs. S1–S6), `figures/ovito/render_devices.py` (Fig. 1(c) renders) | `manuscript/figures/` (created on first run) | all figures |
 
-Table 2 collects numbers from `s1_summary.json`, `s2_summary.json`, `s3_summary.json`, `s3f_lambda_correction.json`
+Table 1 collects numbers from `s1_summary.json`, `s2_summary.json`, `s3_summary.json`, `s3f_lambda_correction.json`
 and `s4b_ishe.json`.
 
 ## Environment
@@ -80,4 +81,4 @@ processes, checks free memory and checkpoints every task, so an interrupted run 
 
 The code is released under the MIT License (`LICENSE`) and the data under CC BY 4.0. If you use them, please cite
 the paper and this archive: doi:[10.5281/zenodo.24238844](https://doi.org/10.5281/zenodo.24238844) (all versions;
-v1.1.0, the version cited in the paper, is [10.5281/zenodo.24239467](https://doi.org/10.5281/zenodo.24239467)).
+each release also has its own DOI, listed on the Zenodo page).

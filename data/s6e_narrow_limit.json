@@ -1,0 +1,47 @@
+{
+ "lambda_arm/lambda_sf": 0.7931,
+ "narrow limit, long input, output = 1 lambda_sf": {
+  "L": -0.3368,
+  "T": -0.2052
+ },
+ "narrow limit, long input, output = 2 lambda_sf": {
+  "L": -0.6526,
+  "T": -0.6113
+ },
+ "c' L, ratio 0.5-4, arms >= W, L_tot <= lambda_sf": [
+  0.0825,
+  0.1585
+ ],
+ "max |dP| L, any ratio, L_tot <= 0.55 lambda_sf": 0.0458,
+ "c' T, ratio 0.25-2, arms >= W, L_tot <= lambda_sf": [
+  0.0994,
+  0.214
+ ],
+ "max |dP| T, any ratio, L_tot <= 0.55 lambda_sf": 0.0613,
+ "network": {
+  "lambda_sf = 2W, output = 1 lambda_sf": {
+   "L": -0.4394,
+   "T": -0.2907
+  },
+  "lambda_sf = 2W, output = 2 lambda_sf": {
+   "L": -0.6823,
+   "T": -0.6376
+  },
+  "lambda_sf = 5W, output = 1 lambda_sf": {
+   "L": -0.3826,
+   "T": -0.2418
+  },
+  "lambda_sf = 5W, output = 2 lambda_sf": {
+   "L": -0.666,
+   "T": -0.6227
+  },
+  "lambda_sf = 10W, output = 1 lambda_sf": {
+   "L": -0.3774,
+   "T": -0.2391
+  },
+  "lambda_sf = 10W, output = 2 lambda_sf": {
+   "L": -0.6646,
+   "T": -0.6219
+  }
+ }
+}
